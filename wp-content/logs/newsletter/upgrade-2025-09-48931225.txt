@@ -1,0 +1,38 @@
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.3 MB/512 MB - dadhichmohak > Start upgrade from 0.0.0
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > Backing up options of 0.0.0
+03-09-2025 20:34:14 - INFO  - 8.9.4 - 66.6 MB/512 MB - dadhichmohak > End
